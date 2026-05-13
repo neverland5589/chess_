@@ -1,0 +1,39 @@
+// {
+//     "version": "2.0.0",
+//     "tasks": [
+//         {
+//             "label": "Build STM32",
+//             "type": "shell",
+//             "command": "make",
+//             "group": {
+//                 "kind": "test",
+//                 "isDefault": true
+//             },
+//             "problemMatcher": []
+//         },
+//         {
+//             "label": "Flash STM32",
+//             "type": "shell",
+//             "command": "make flash"
+//         }
+//     ]
+// }
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build STM32",
+            "type": "shell",
+            "command": "make",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Flash STM32",
+            "type": "shell",
+            "command": "make flash"
+        }
+    ]
+}

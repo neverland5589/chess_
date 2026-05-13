@@ -1,0 +1,33 @@
+{
+    "configurations": [
+        {
+            "name": "STM32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/CMSIS",
+                "${workspaceFolder}/CMSIS/CoreSupport",
+                "${workspaceFolder}/CMSIS/CM3/CoreSupport",
+                "${workspaceFolder}/CMSIS/CM3/DeviceSupport/ST/STM32F10x",
+                "${workspaceFolder}/STM32F10x_StdPeriph_Driver/inc",
+                "${workspaceFolder}/SYSTEM",
+                "${workspaceFolder}/USER",
+                "${workspaceFolder}/HARDWARE",
+                "${workspaceFolder}/USER/HARDWARE"
+            ],
+            "defines": [
+                "USE_STDPERIPH_DRIVER",
+                "STM32F10X_MD",
+
+                "RTE_DEVICE_STDPERIPH_GPIO",
+                "RTE_DEVICE_STDPERIPH_RCC",
+                "RTE_DEVICE_STDPERIPH_TIM",
+                "RTE_DEVICE_STDPERIPH_FRAMEWORK"
+            ],
+            "compilerPath": "${userHome}/.eide/tools/gcc_arm/bin/arm-none-eabi-gcc.exe",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "gcc-arm"
+        }
+    ],
+    "version": 4
+}
